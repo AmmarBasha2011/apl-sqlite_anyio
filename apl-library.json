@@ -1,0 +1,20 @@
+{
+  "name": "sqlite_anyio",
+  "package": "sqlite-anyio",
+  "version": "1.0.0",
+  "title": "مكتبة sqlite_anyio — مكتبة sqlite_anyio للغة APL للغة APL",
+  "description": "مكتبة sqlite_anyio للغة APL. كلمات عربية للغة APL تلف حزمة sqlite_anyio.",
+  "entry": "sqlite_anyio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqlite-anyio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlite_anyio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlite_anyio"
+}
